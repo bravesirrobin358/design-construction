@@ -1,0 +1,11 @@
+.add-entry {
+    border: 1px solid ;
+    padding: 10px 2px;
+    font-size: 16px;
+    width: 300px;
+    display: inline-block;
+}
+.btn {
+    margin-left: 30px;
+    padding-left: px;
+}

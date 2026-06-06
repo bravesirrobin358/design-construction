@@ -1,0 +1,20 @@
+<div class="row">
+    <div class="list-item col-md-3"> 
+        <app-list-element-entry
+      (fireCreate)='addToList($event)'
+    ></app-list-element-entry>
+    </div>
+  <br>
+
+    <div class="shopping-list" *ngIf="itemlist.length > 0"> 
+        <div
+      *ngFor="let item of itemlist; index as i" class="shopping-item">
+      <div class="item">{{item}}</div>
+      <div class="button-wrap">
+      <button (click)="removeFromList(i)" class="remove-button">Remove</button></div>
+    </div>
+    </div>
+</div>
+
+
+

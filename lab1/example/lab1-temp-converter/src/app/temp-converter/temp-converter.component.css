@@ -1,0 +1,14 @@
+input {
+    border-style: double;
+    width: 150px;
+}
+button {
+    background-color: rgba(138, 139, 139, 0.877);
+    padding: 20px 25px;
+    font-size: 18px;
+    color: rgba(255, 255, 255, 0);
+}
+
+label {
+    font-size: 20px;
+}

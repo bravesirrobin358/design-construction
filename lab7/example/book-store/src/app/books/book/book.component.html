@@ -1,0 +1,10 @@
+<div *ngIf="!selectedBook">
+  <h2>Sorry can't find the requested book...</h2>
+</div>
+<div *ngFor="let book of selectedBook">
+  <div class="item">Category: {{ book.category }}</div>
+  <div class="item">Title: {{ book.title }}</div>
+  <div class="item">ID: {{ book.id }}</div>
+  <div class="item">Cost: {{ book.cost }}</div>
+  <div class="item">Year: {{ book.year }}</div>
+</div>

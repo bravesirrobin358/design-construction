@@ -1,0 +1,24 @@
+package seg3x02.calculator.controller
+
+ import org.springframework.web.bind.annotation.GetMapping
+ import org.springframework.web.bind.annotation.PathVariable
+ import org.springframework.web.bind.annotation.RequestMapping
+ import org.springframework.web.bind.annotation.RestController
+
+ @RestController
+ @RequestMapping("calculator")
+ class CalcController {
+     @GetMapping("/add/{number1}/{number2}")
+     fun getAdd(@PathVariable number1: Double, @PathVariable number2: Double) = if ((number1 + number2) == (number1 + number2).toInt().toDouble()) (number1 + number2).toInt() else (number1 + number2)
+
+     @GetMapping("/subtract/{number1}/{number2}")
+     fun getSub(@PathVariable number1: Double, @PathVariable number2: Double) = if ((number1 - number2) == (number1 - number2).toInt().toDouble()) (number1 - number2).toInt() else (number1 - number2)
+
+     @GetMapping("/multiply/{number1}/{number2}")
+     fun getMul(@PathVariable number1: Double, @PathVariable number2: Double) = if ((number1 * number2) == (number1 * number2).toInt().toDouble()) (number1 * number2).toInt() else (number1 * number2)
+
+     @GetMapping("/divide/{number1}/{number2}")
+     fun getDiv(@PathVariable number1: Double, @PathVariable number2: Double) = if ((number1 / number2) == (number1 / number2).toInt().toDouble()) (number1 /number2).toInt() else (number1 / number2)
+
+
+     }

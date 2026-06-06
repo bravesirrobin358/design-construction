@@ -1,0 +1,63 @@
+<div class="container">
+  <h1>User Form</h1>
+  <form [formGroup]="UserForm" (ngSubmit)="onSubmit()">
+    <div class="mb-3">
+      <label for="fn">First name:</label>
+      <input
+        type="text"
+        class="form-control"
+        id="fn"
+        formControlName="fn"
+        required
+      />
+      <div [hidden]="fn.pristine || fn.valid" class="alert alert-danger">
+        First Name is required.
+      </div>
+    </div>
+    <div class="mb-3">
+      <label for="ln">Last name:</label>
+      <input
+        type="text"
+        class="form-control"
+        id="ln"
+        formControlName="ln"
+        required
+      />
+      <div [hidden]="ln.pristine || ln.valid" class="alert alert-danger">
+        Last Name is required.
+      </div>
+    </div>
+    <div class="mb-3">
+      <label for="phonenumber">Phone number:</label>
+      <input
+        type="text"
+        class="form-control"
+        id="title"
+        pattern="[1-9]\d\d[1-9]\d\d\d\d\d\d"
+        formControlName="phonenumber"
+      />
+      <div
+        [hidden]="phonenumber.pristine || phonenumber.valid"
+        class="alert alert-danger"
+      >
+        Phone number should be a 10-digit number where the 1st and 4th number
+        should be non-zero.
+      </div>
+    </div>
+    <div class="mb-3">
+      <label for="email">Email:</label>
+      <input
+        type="text"
+        class="form-control"
+        id="email"
+        formControlName="email"
+      />
+      <div [hidden]="email.pristine || email.valid" class="alert alert-danger">
+        Email must be a valid email pattern
+      </div>
+    </div>
+    <button type="submit" class="btn btn-success" [disabled]="UserForm.invalid">
+      Submit
+    </button>
+  </form>
+</div>

@@ -1,0 +1,37 @@
+
+<table>
+<tbody>
+<tr>
+<td>
+<label for="fn">First number:</label>
+</td>
+<td>
+<input name="fn" id="fn" value="{{fnVal | number: '1.0-10'}}" #fn>
+</td>
+</tr>
+<tr>
+<td>
+<label for="sn">Second number:</label>
+</td>
+<td>
+<input name="sn" id="sn" value="{{snVal | number: '1.0-10'}}" #sn>
+</td>
+</tr>
+<tr>
+<td>
+<label for="res">Result:</label>
+</td>
+<td>
+<input name="res" id="res" value="{{resVal | number: '1.0-10'}}" #sn>
+</td>
+</tr>
+<tr>
+<td colspan="100%">
+<button (click)="add(fn.value, sn.value)">+</button>
+<button (click)="sub(fn.value, sn.value)">-</button>
+<button (click)="mul(fn.value, sn.value)">*</button>
+<button (click)="div(fn.value, sn.value)">/</button>
+</td>
+</tr>
+</tbody>
+</table>

@@ -1,0 +1,254 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/24.7.17 Chrome/128.0.6613.36 Electron/32.0.1 Safari/537.36" version="24.7.17" pages="3">
+  <diagram name="Level 1" id="9lzFyJHkRpuyB6JqtNur">
+    <mxGraphModel dx="1787" dy="561" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="UgXN_RQWUkuDmbKgLaIi-7" value=":RemoveTeamMember" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="1" vertex="1">
+          <mxGeometry x="84.4" y="55" width="160" height="255" as="geometry" />
+        </mxCell>
+        <mxCell id="UgXN_RQWUkuDmbKgLaIi-8" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="UgXN_RQWUkuDmbKgLaIi-7" vertex="1">
+          <mxGeometry x="75" y="55" width="10" height="165" as="geometry" />
+        </mxCell>
+        <mxCell id="UgXN_RQWUkuDmbKgLaIi-9" value=":TeamFacade" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="1" vertex="1">
+          <mxGeometry x="394.4" y="50" width="100" height="257.5" as="geometry" />
+        </mxCell>
+        <mxCell id="UgXN_RQWUkuDmbKgLaIi-11" value="" style="html=1;verticalAlign=bottom;startArrow=none;startFill=0;endArrow=block;startSize=8;curved=0;rounded=0;" parent="1" target="UgXN_RQWUkuDmbKgLaIi-12" edge="1">
+          <mxGeometry width="60" relative="1" as="geometry">
+            <mxPoint x="169.4" y="150.00499999999997" as="sourcePoint" />
+            <mxPoint x="354.4" y="150.00499999999997" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UgXN_RQWUkuDmbKgLaIi-12" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="1" vertex="1">
+          <mxGeometry x="439.4" y="138" width="10" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="UgXN_RQWUkuDmbKgLaIi-13" value="opt" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;" parent="1" vertex="1">
+          <mxGeometry x="74.4" y="207.5" width="710" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="UgXN_RQWUkuDmbKgLaIi-14" value="success &amp;amp;&amp;amp;&lt;div&gt;email != null&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="64.4" y="237.5" width="90" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="UgXN_RQWUkuDmbKgLaIi-15" value="removeTeamMember(teamId, memberId)" style="html=1;verticalAlign=bottom;startArrow=circle;startFill=1;endArrow=open;startSize=6;endSize=8;curved=0;rounded=0;" parent="1" edge="1">
+          <mxGeometry x="0.0017" width="80" relative="1" as="geometry">
+            <mxPoint x="-200" y="130" as="sourcePoint" />
+            <mxPoint x="159.4" y="130" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UgXN_RQWUkuDmbKgLaIi-16" value=":EmailService" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="1" vertex="1">
+          <mxGeometry x="654.4" y="50" width="130" height="260" as="geometry" />
+        </mxCell>
+        <mxCell id="UgXN_RQWUkuDmbKgLaIi-17" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="UgXN_RQWUkuDmbKgLaIi-16" vertex="1">
+          <mxGeometry x="60" y="181.5" width="10" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="UgXN_RQWUkuDmbKgLaIi-18" value="email = getUserEmailAddress(memberId)" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" parent="1" source="UgXN_RQWUkuDmbKgLaIi-8" target="UgXN_RQWUkuDmbKgLaIi-21" edge="1">
+          <mxGeometry width="80" relative="1" as="geometry">
+            <mxPoint x="174.4" y="200" as="sourcePoint" />
+            <mxPoint x="624.4" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UgXN_RQWUkuDmbKgLaIi-19" value="sendStudentRemovedFromTeam(email)" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" parent="1" target="UgXN_RQWUkuDmbKgLaIi-17" edge="1">
+          <mxGeometry width="80" relative="1" as="geometry">
+            <mxPoint x="169.4" y="240" as="sourcePoint" />
+            <mxPoint x="264.4" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UgXN_RQWUkuDmbKgLaIi-20" value=":UserFacade" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="1" vertex="1">
+          <mxGeometry x="534.4" y="50" width="100" height="260" as="geometry" />
+        </mxCell>
+        <mxCell id="UgXN_RQWUkuDmbKgLaIi-21" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="UgXN_RQWUkuDmbKgLaIi-20" vertex="1">
+          <mxGeometry x="45" y="137.5" width="10" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="5gSoLxXVgumDNoJhAtvT-1" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 11px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: nowrap; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;&quot;&gt;success = removeMember(UUID.fromString(&quot;&quot;), teamId, userId)&lt;/span&gt;" style="text;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="180" y="110" width="340" height="20" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="NR5COtiUtSsD78abMHWQ" name="Level 2">
+    <mxGraphModel dx="1782" dy="558" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="MknhtUu7xnvkeHsgHpty-2" value=":TeamFacade" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="1" vertex="1">
+          <mxGeometry x="130" y="20" width="180" height="560" as="geometry" />
+        </mxCell>
+        <mxCell id="MknhtUu7xnvkeHsgHpty-5" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="MknhtUu7xnvkeHsgHpty-2" vertex="1">
+          <mxGeometry x="85" y="65" width="10" height="495" as="geometry" />
+        </mxCell>
+        <mxCell id="MknhtUu7xnvkeHsgHpty-6" value="removeMember(instructorId, teamId, userId)" style="html=1;verticalAlign=bottom;startArrow=circle;startFill=1;endArrow=open;startSize=6;endSize=8;curved=0;rounded=0;" parent="1" target="MknhtUu7xnvkeHsgHpty-5" edge="1">
+          <mxGeometry width="80" relative="1" as="geometry">
+            <mxPoint x="-30" y="100" as="sourcePoint" />
+            <mxPoint x="140" y="100" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MknhtUu7xnvkeHsgHpty-7" value=":UserRepository" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="1" vertex="1">
+          <mxGeometry x="330" y="20" width="390" height="560" as="geometry" />
+        </mxCell>
+        <mxCell id="MknhtUu7xnvkeHsgHpty-8" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="MknhtUu7xnvkeHsgHpty-7" vertex="1">
+          <mxGeometry x="50" y="100" width="10" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="MknhtUu7xnvkeHsgHpty-3" value="opt" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;" parent="MknhtUu7xnvkeHsgHpty-7" vertex="1">
+          <mxGeometry x="-320" y="345" width="710" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="MknhtUu7xnvkeHsgHpty-4" value="!success" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="MknhtUu7xnvkeHsgHpty-7" vertex="1">
+          <mxGeometry x="-240" y="345" width="70" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="MknhtUu7xnvkeHsgHpty-9" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="MknhtUu7xnvkeHsgHpty-7" vertex="1">
+          <mxGeometry x="-110" y="485" width="10" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="MknhtUu7xnvkeHsgHpty-10" value="emit(MemberRemovedEvent(instructorId, teamId, Date(), userId))" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;" parent="MknhtUu7xnvkeHsgHpty-7" target="MknhtUu7xnvkeHsgHpty-9" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-105" y="465" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="-75" y="495" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MknhtUu7xnvkeHsgHpty-12" value="save(team)" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" parent="MknhtUu7xnvkeHsgHpty-7" target="MknhtUu7xnvkeHsgHpty-11" edge="1">
+          <mxGeometry width="80" relative="1" as="geometry">
+            <mxPoint x="-105" y="444" as="sourcePoint" />
+            <mxPoint x="50" y="444" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MknhtUu7xnvkeHsgHpty-13" value="true" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" parent="MknhtUu7xnvkeHsgHpty-7" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-115" y="555" as="sourcePoint" />
+            <mxPoint x="-260" y="555" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MknhtUu7xnvkeHsgHpty-11" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="MknhtUu7xnvkeHsgHpty-7" vertex="1">
+          <mxGeometry x="180" y="435" width="10" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="MknhtUu7xnvkeHsgHpty-23" value="false" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" parent="MknhtUu7xnvkeHsgHpty-7" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-115" y="389.86" as="sourcePoint" />
+            <mxPoint x="-260" y="389.86" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MknhtUu7xnvkeHsgHpty-14" value="user = findById(userId)" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" parent="1" source="MknhtUu7xnvkeHsgHpty-5" edge="1">
+          <mxGeometry width="80" relative="1" as="geometry">
+            <mxPoint x="230" y="129" as="sourcePoint" />
+            <mxPoint x="380" y="129" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MknhtUu7xnvkeHsgHpty-15" value=":TeamRepository" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="1" vertex="1">
+          <mxGeometry x="460" y="20" width="110" height="560" as="geometry" />
+        </mxCell>
+        <mxCell id="MknhtUu7xnvkeHsgHpty-16" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="MknhtUu7xnvkeHsgHpty-15" vertex="1">
+          <mxGeometry x="50" y="130" width="10" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="MknhtUu7xnvkeHsgHpty-17" value="team = findById(teamId)" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" parent="1" source="MknhtUu7xnvkeHsgHpty-5" edge="1">
+          <mxGeometry width="80" relative="1" as="geometry">
+            <mxPoint x="230" y="161" as="sourcePoint" />
+            <mxPoint x="510" y="161" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MknhtUu7xnvkeHsgHpty-18" value="opt" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;" parent="1" vertex="1">
+          <mxGeometry x="10" y="170" width="710" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="MknhtUu7xnvkeHsgHpty-19" value="!team || user" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
+          <mxGeometry x="110" y="180" width="90" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="MknhtUu7xnvkeHsgHpty-20" value="team:Team" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="1" vertex="1">
+          <mxGeometry x="590" y="20" width="110" height="560" as="geometry" />
+        </mxCell>
+        <mxCell id="MknhtUu7xnvkeHsgHpty-21" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="MknhtUu7xnvkeHsgHpty-20" vertex="1">
+          <mxGeometry x="50" y="320" width="10" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="MknhtUu7xnvkeHsgHpty-22" value="false" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="215" y="230" as="sourcePoint" />
+            <mxPoint x="70" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="MknhtUu7xnvkeHsgHpty-24" value="success = removeMember(userId)" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" parent="1" edge="1">
+          <mxGeometry width="80" relative="1" as="geometry">
+            <mxPoint x="220" y="350" as="sourcePoint" />
+            <mxPoint x="645" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pZPzIrdxKt0GUkNJyyJW-5" value="opt" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;" vertex="1" parent="1">
+          <mxGeometry y="259" width="710" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="pZPzIrdxKt0GUkNJyyJW-6" value="team.liaison.userId == userId&lt;div&gt;&amp;amp;&amp;amp; team.getMembers().size != 1&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="40" y="259" width="200" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="pZPzIrdxKt0GUkNJyyJW-7" value="false" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="205" y="319" as="sourcePoint" />
+            <mxPoint x="60" y="319" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="7UH0gU8bohNXP0-4ElKE" name="Level 2">
+    <mxGraphModel dx="819" dy="447" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="kmDBJ-PfX2BH-xpnM02y-1" value=":UserFacade" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="325" y="270" width="180" height="380" as="geometry" />
+        </mxCell>
+        <mxCell id="kmDBJ-PfX2BH-xpnM02y-4" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="kmDBJ-PfX2BH-xpnM02y-1">
+          <mxGeometry x="85" y="65" width="10" height="295" as="geometry" />
+        </mxCell>
+        <mxCell id="kmDBJ-PfX2BH-xpnM02y-5" value="getUserEmailAddress(userId)" style="html=1;verticalAlign=bottom;startArrow=circle;startFill=1;endArrow=open;startSize=6;endSize=8;curved=0;rounded=0;" edge="1" parent="1" target="kmDBJ-PfX2BH-xpnM02y-4">
+          <mxGeometry width="80" relative="1" as="geometry">
+            <mxPoint x="160" y="350" as="sourcePoint" />
+            <mxPoint x="405" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kmDBJ-PfX2BH-xpnM02y-6" value=":UserRepository" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="535" y="270" width="110" height="380" as="geometry" />
+        </mxCell>
+        <mxCell id="kmDBJ-PfX2BH-xpnM02y-7" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="kmDBJ-PfX2BH-xpnM02y-6">
+          <mxGeometry x="50" y="100" width="10" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="kmDBJ-PfX2BH-xpnM02y-8" value="user = findById(userId)" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="80" relative="1" as="geometry">
+            <mxPoint x="420" y="381" as="sourcePoint" />
+            <mxPoint x="585" y="381" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kmDBJ-PfX2BH-xpnM02y-9" value="alt" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;" vertex="1" parent="1">
+          <mxGeometry x="310" y="420" width="490" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="kmDBJ-PfX2BH-xpnM02y-10" value="user != null" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="310" y="450" width="80" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="6jnlZWH0c6EZrkQoQowE-1" value="user:User" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="670" y="270" width="110" height="380" as="geometry" />
+        </mxCell>
+        <mxCell id="6jnlZWH0c6EZrkQoQowE-2" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="6jnlZWH0c6EZrkQoQowE-1">
+          <mxGeometry x="50" y="170" width="10" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="6jnlZWH0c6EZrkQoQowE-3" value="email = getEmail()" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;entryX=-0.035;entryY=0.498;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="kmDBJ-PfX2BH-xpnM02y-4" target="6jnlZWH0c6EZrkQoQowE-2">
+          <mxGeometry width="80" relative="1" as="geometry">
+            <mxPoint x="425" y="450" as="sourcePoint" />
+            <mxPoint x="700" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6jnlZWH0c6EZrkQoQowE-4" value="email" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="410" y="510" as="sourcePoint" />
+            <mxPoint x="330" y="510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6jnlZWH0c6EZrkQoQowE-5" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="310" y="530" width="490" height="8" as="geometry" />
+        </mxCell>
+        <mxCell id="6jnlZWH0c6EZrkQoQowE-6" value="else" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="320" y="538" width="50" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="6jnlZWH0c6EZrkQoQowE-7" value="null" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="410" y="590" as="sourcePoint" />
+            <mxPoint x="330" y="590" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
